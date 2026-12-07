@@ -132,13 +132,17 @@ My approach emphasizes:
 
 ---
 
-### Future Plans
+### Future Project & Plans
 
 I’m planning to pursue professional development and resilience improvements, including:
 
+#### Plans
 - Begin studying and training for the **Project Management Professional (PMP)** certification.
 - Explore studying for either the **Certified Information Security Manager (CISM)** or **Certified Information Systems Security Professional (CISSP)** certification.
+
+#### Projects
 - Overhaul backup and disaster recovery (DR) solutions to strengthen data protection and organizational resilience.
+- Core Server Swap/Upgrade 
 
 ---
 
