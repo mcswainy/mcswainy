@@ -142,7 +142,8 @@ I’m planning to pursue professional development and resilience improvements, i
 
 #### Projects
 - Overhaul backup and disaster recovery (DR) solutions to strengthen data protection and organizational resilience.
-- Core Server Swap/Upgrade 
+- Core Server Swap/Upgrade
+- VoIP Phone System Migration
 
 ---
 
